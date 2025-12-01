@@ -1,2 +1,2 @@
-# HyperLocal_Services_MarketPalace
-A Hyperlocal Services Marketplace built using MERN Stack
+# HyperLocal-Services-MarketPalace
+Mern Stack
