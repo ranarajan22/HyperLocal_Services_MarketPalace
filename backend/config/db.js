@@ -4,10 +4,10 @@ require('dotenv').config();
 
 const connectDB = async () => {
   try {
-    const mongoUri = process.env.MONGO_URI;
+    const mongoUri = process.env.MONGODB_URI;
 
     if (!mongoUri) {
-      console.error("❌ ERROR: MONGO_URI is missing in backend/.env");
+      console.error("❌ ERROR: MONGODB_URI is missing in backend/.env");
       process.exit(1);
     }
 
